@@ -1,2 +1,0 @@
-<a href="https://uday-kiran-tau.vercel.app/"><img src="assets/profile.svg" alt="Uday Kiran, AI and ML Engineer. Sectors: AI and ML, Quantum Computing, Space." width="100%"/></a><br/>
-<a href="https://www.linkedin.com/in/udaykiran1111/"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="33%"/></a><a href="mailto:vattikutiudaykiran11@gmail.com"><img src="assets/link-mail.svg" alt="Email" width="33%"/></a><a href="https://uday-kiran-tau.vercel.app/"><img src="assets/link-portfolio.svg" alt="Portfolio" width="33%"/></a>
